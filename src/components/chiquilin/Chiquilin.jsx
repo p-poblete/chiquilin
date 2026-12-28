@@ -1,4 +1,3 @@
-import React from 'react';
 import { ChiquilinSprite } from './ChiquilinSprite';
 
 export const Chiquilin = ({

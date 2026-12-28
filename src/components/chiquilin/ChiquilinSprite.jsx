@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+import { useEffect } from 'react';
 import { CHIQUILIN_PARTS, ACCESSORIES, SLEEP_DROP } from '../../data/assetsMap';
 import { CHIQUILIN_STATES } from '../../data/chiquilinStates';
 

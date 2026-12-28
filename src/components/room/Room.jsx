@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 
 const BASEBOARD = '#FFFFFF';
 const WOOD = '#E8C9A0';

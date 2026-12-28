@@ -1,4 +1,3 @@
-import React from 'react';
 import { ACCESSORIES } from '../../data/assetsMap';
 
 export const AccessoriesPanel = ({ selectedAccessories, onSelectAccessory, onClose }) => {

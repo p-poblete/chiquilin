@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import { Room } from './components/room/Room';
 import { Chiquilin } from './components/chiquilin/Chiquilin';
 import { DraggableItem } from './components/interactions/DraggableItem';
@@ -96,6 +96,8 @@ export default function App() {
 
   // Al cambiar el layout (rotar, redimensionar) los juguetes sueltos vuelven al área visible.
   useEffect(() => {
+    // Ajuste puntual ante un cambio de tamaño; devuelve prev si nada se mueve, así que no encadena renders.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setItemPositions((prev) => {
       let changed = false;
       const next = {};
